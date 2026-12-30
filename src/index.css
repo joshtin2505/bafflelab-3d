@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #F3F2EE;
+  --color-panel: #FFFFFF;
+  --color-subtle: #EAE8E2;
+  --color-line: #DCDAD3;
+  --color-ink: #181A1B;
+  --color-ink-muted: #5C6166;
+  --color-accent: #1D5B9B;
+  --color-accent-hover: #17497D;
+  --color-alert: #C4511F;
+  --color-ok: #1E7A50;
+  --color-warn: #B57A10;
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  background-color: #F3F2EE;
+  color: #181A1B;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C9C6BC;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A9A69C;
+}
+
+/* Focus rings */
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #1D5B9B;
+  outline-offset: 1px;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+}
