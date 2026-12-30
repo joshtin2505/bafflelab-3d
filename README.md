@@ -4,7 +4,7 @@ Editor 3D interactivo para aprender y diseñar monitores de estudio DIY de dos v
 
 Su objetivo es ayudar a principiantes a comprender el litraje, los parámetros Thiele/Small, las cajas selladas y bass-reflex, el puerto, el crossover y el baffle step, hasta obtener planos reales para pedir cortes en carpintería.
 
-**Demo:** [bafflelab.joshtin.tech](https://bafflelab.joshtin.tech) (Vercel; los cambios pueden tardar unos minutos en propagarse).
+**Demo:** [bafflelab.joshtin.tech](https://bafflelab.joshtin.tech) y [bafflelab-3d.vercel.app](https://bafflelab-3d.vercel.app), desplegadas en Vercel y verificadas con HTTP 200.
 
 ## Funciones
 
@@ -47,6 +47,14 @@ La aplicación usa React 19, TypeScript, Vite 6, Tailwind CSS v4, Three.js, Reac
 - `src/editor/`: escena y paneles del editor.
 - `src/guide/` y `src/test/`: guía y pruebas.
 - `docs/codex-audit-report.md`: registro de auditoría y hoja de ruta.
+
+## Documentación
+
+- [Arquitectura](docs/ARCHITECTURE.md): estructura, estado, escena y aprendizaje.
+- [Acústica](docs/ACOUSTICS.md): modelos, cálculos y limitaciones.
+- [Exportación y taller](docs/EXPORT_AND_WORKSHOP.md): cortes, colisiones y formatos.
+- [Despliegue](docs/DEPLOYMENT.md): infraestructura y verificación local.
+- [Informe de auditoría](docs/codex-audit-report.md): hallazgos y hoja de ruta.
 
 ## Alcance y limitaciones
 
